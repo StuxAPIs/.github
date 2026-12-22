@@ -4,7 +4,7 @@
 
 ## Welcome to the StuxAPIs Official GitHub!
 
-### *Powering the Stux.Group Ecosystem*
+### *The Code That Connects*
 
 We are dedicated to building and maintaining the APIs that power the Stux.Group family of services. Here's how you can connect with us and support our mission!
 
