@@ -64,4 +64,4 @@ This project uses [Date Versioning](https://datevers.ing). To release:
 
 ---
 
-*StuxAPIs is part of the [Stux.Group](https://github.com/StuxGroup) Brand of Companies.*
+*StuxAPIs is part of the [Stux.Group](https://github.com/StuxGroup) brand of businesses.*
